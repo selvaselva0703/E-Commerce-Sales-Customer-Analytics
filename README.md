@@ -243,33 +243,6 @@ Developed a four-page interactive dashboard to present business performance and 
 6. **Optimise Marketing Strategies:** Evaluate acquisition channels based on customer quality, repeat purchases and customer value rather than customer volume alone.
 
 ---
-
-## 📁 Project Structure
-
-```text
-E-Commerce-Analytics/
-│
-├── Python/
-│   ├── 01_Data_Inspection.ipynb
-│   ├── 02_Exploratory_Data_Analysis.ipynb
-│   ├── 03_RFM_Customer_Segmentation.ipynb
-│   └── 04_Customer_Cohort_Analysis.ipynb
-│
-├── SQL/
-│   └── e_commerce_analysis.sql
-│
-├── PowerBI/
-│   └── e_commerce_analysis_dashboard.pbix
-│
-├── Dashboard_Screenshots/
-│
-└── README.md
-```
-
-*Note: Organize your actual files into these folders before using this structure in GitHub. Add the source CSV files or a link to the dataset if you are permitted to share them.*
-
----
-
 ## 🚀 What I Learned
 
 Through this project, I gained practical experience in:
